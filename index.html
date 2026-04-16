@@ -294,6 +294,17 @@
       line-height: 1.7; white-space: pre-wrap; padding-right: 70px;
     }
 
+    /* ── URL BUTTON ── */
+    .url-btn {
+      display: inline-flex; align-items: center; gap: 5px;
+      margin-top: 11px; padding: 6px 14px; border-radius: 8px;
+      font-size: 12px; font-weight: 500; text-decoration: none;
+      background: var(--surface2); border: 1px solid var(--border);
+      color: var(--muted); cursor: pointer; transition: all 0.18s;
+      white-space: nowrap;
+    }
+    .url-btn:hover { background: var(--accent); border-color: var(--accent); color: #fff; }
+
     /* ── NOTHING ── */
     .nothing { padding: 20px 18px; font-size: 13px; color: var(--dim); font-style: italic; }
 
@@ -697,6 +708,11 @@ function trendBadge(t) {
   return cls ? `<span class="badge ${cls}">${label}</span>` : '';
 }
 
+function urlBtn(link, label) {
+  if (!link) return '';
+  return `<a class="url-btn" href="${link}" target="_blank" rel="noopener">${label} ↗</a>`;
+}
+
 function itemAttrs(item) {
   const t = (item.tags || []).join(' ');
   const cs = (item.sources || []).length >= 2 ? 'yes' : 'no';
@@ -767,7 +783,7 @@ function render() {
     <div class="story item" ${itemAttrs(s)}>
       <div class="story-num">${String(i+1).padStart(2,'0')}</div>
       <div class="story-body">
-        <div class="story-hl"><a href="${s.link}" target="_blank">${esc(s.headline)}</a></div>
+        <div class="story-hl">${esc(s.headline)}</div>
         <div class="story-sum">${esc(s.summary)}</div>
         <div class="story-foot">
           ${crossBadge(s.sources)}
@@ -775,6 +791,7 @@ function render() {
           ${verdict(s.verdict)}
           ${tags(s.tags)}
         </div>
+        ${urlBtn(s.link, 'Open source')}
       </div>
     </div>`).join('');
   html += section('stories','🔥','Top Stories This Week', D.topStories.length, storiesHtml || nothing());
@@ -790,7 +807,7 @@ function render() {
     ytHtml += ch.videos.map(v => `
       <div class="item" ${itemAttrs(v)}>
         <div class="item-top">
-          <div class="item-title"><a href="${v.link}" target="_blank">${esc(v.title)}</a></div>
+          <div class="item-title">${esc(v.title)}</div>
           <div class="item-badges">${verdict(v.verdict)}</div>
         </div>
         <div class="item-meta">
@@ -798,6 +815,7 @@ function render() {
           ${tags(v.tags)}
         </div>
         <div class="item-body">${esc(v.takeaway)}</div>
+        ${urlBtn(v.link, 'Watch on YouTube')}
       </div>`).join('');
   }
   const ytCount = D.youtube.reduce((n,c) => n + (c.videos||[]).length, 0);
@@ -811,33 +829,36 @@ function render() {
   hfHtml += (hf.models||[]).map(m => `
     <div class="item" ${itemAttrs(m)}>
       <div class="item-top">
-        <div class="item-title"><a href="${m.link}" target="_blank">${esc(m.name)}</a></div>
+        <div class="item-title">${esc(m.name)}</div>
         <div class="item-badges">${verdict(m.verdict)}</div>
       </div>
       <div class="item-meta">${tags(m.tags)}</div>
       <div class="item-body">${esc(m.summary)}</div>
+      ${urlBtn(m.link, 'View on HuggingFace')}
     </div>`).join('') || nothing();
 
   hfHtml += `<div class="sub-head">Interesting Datasets</div>`;
   hfHtml += (hf.datasets||[]).map(d => `
     <div class="item" ${itemAttrs(d)}>
       <div class="item-top">
-        <div class="item-title"><a href="${d.link}" target="_blank">${esc(d.name)}</a></div>
+        <div class="item-title">${esc(d.name)}</div>
         <div class="item-badges">${verdict(d.verdict)}</div>
       </div>
       <div class="item-meta">${tags(d.tags)}</div>
       <div class="item-body">${esc(d.summary)}</div>
+      ${urlBtn(d.link, 'View dataset')}
     </div>`).join('') || nothing();
 
   hfHtml += `<div class="sub-head">Papers Worth Reading</div>`;
   hfHtml += (hf.papers||[]).map(p => `
     <div class="item" ${itemAttrs(p)}>
       <div class="item-top">
-        <div class="item-title"><a href="${p.link}" target="_blank">${esc(p.name)}</a></div>
+        <div class="item-title">${esc(p.name)}</div>
         <div class="item-badges">${verdict(p.verdict)}</div>
       </div>
       <div class="item-meta"><span style="color:var(--dim)">${esc(p.authors)}</span> ${tags(p.tags)}</div>
       <div class="item-body">${esc(p.summary)}</div>
+      ${urlBtn(p.link, 'Read paper')}
     </div>`).join('') || nothing();
 
   const hfCount = (hf.models||[]).length + (hf.datasets||[]).length + (hf.papers||[]).length;
@@ -847,7 +868,7 @@ function render() {
   let ocHtml = (D.openclaw||[]).map(o => `
     <div class="item" ${itemAttrs(o)}>
       <div class="item-top">
-        <div class="item-title"><a href="${o.link}" target="_blank">${esc(o.title)}</a></div>
+        <div class="item-title">${esc(o.title)}</div>
         <div class="item-badges">
           ${o.type === 'release' ? '<span class="badge b-new">Release</span>' : ''}
           ${verdict(o.verdict)}
@@ -855,6 +876,7 @@ function render() {
       </div>
       <div class="item-meta">${tags(o.tags)}</div>
       <div class="item-body">${esc(o.summary)}</div>
+      ${urlBtn(o.link, o.type === 'release' ? 'View release notes' : 'Open post')}
     </div>`).join('') || nothing();
   html += section('oc','🦅','OpenClaw Updates', (D.openclaw||[]).length, ocHtml);
 
@@ -866,24 +888,26 @@ function render() {
   plHtml += verified.map(p => `
     <div class="item">
       <div class="item-top">
-        <div class="item-title"><a href="${p.link}" target="_blank">${esc(p.name)}</a></div>
+        <div class="item-title">${esc(p.name)}</div>
         <div class="item-badges"><span class="badge b-new">Verified</span></div>
       </div>
       <div class="item-meta"><code style="font-size:11px;color:var(--dim);font-family:monospace">${esc(p.install)}</code></div>
       <div class="item-body">${esc(p.summary)}</div>
+      ${urlBtn(p.link, 'Install plugin')}
     </div>`).join('') || nothing();
 
   plHtml += `<div class="sub-head">Community Skills</div>`;
   plHtml += community.map(p => `
     <div class="item" ${itemAttrs(p)}>
       <div class="item-top">
-        <div class="item-title"><a href="${p.link}" target="_blank">${esc(p.name)}</a></div>
+        <div class="item-title">${esc(p.name)}</div>
         <div class="item-badges">
           ${p.validated ? '<span class="badge b-worth">✓ Validated</span>' : '<span class="badge b-skip">Unverified</span>'}
         </div>
       </div>
       <div class="item-meta"><span style="color:var(--dim)">${esc(p.author)}</span> ${tags(p.tags)}</div>
       <div class="item-body">${esc(p.summary)}</div>
+      ${urlBtn(p.link, 'View on GitHub')}
     </div>`).join('') || nothing();
 
   html += section('plugins','🔌','New Claude Skills & Plugins', verified.length + community.length, plHtml);
@@ -894,18 +918,20 @@ function render() {
   comHtml += (D.community.reddit||[]).map(r => `
     <div class="item">
       <div class="item-top">
-        <div class="item-title"><a href="${r.link}" target="_blank">${esc(r.title)}</a></div>
+        <div class="item-title">${esc(r.title)}</div>
         <div class="item-badges"><span style="font-size:11px;color:var(--dim)">${esc(r.upvotes)}</span></div>
       </div>
       <div class="item-meta"><span style="color:var(--accent);font-size:12px">${esc(r.sub)}</span></div>
       <div class="item-body">${esc(r.summary)}</div>
+      ${urlBtn(r.link, 'Open thread')}
     </div>`).join('') || nothing();
 
   comHtml += `<div class="sub-head">X Highlights</div>`;
   comHtml += (D.community.x||[]).map(x => `
     <div class="item">
-      <div class="item-meta"><a href="${x.link}" target="_blank" style="color:var(--accent);font-weight:600">${esc(x.handle)}</a></div>
+      <div class="item-meta"><span style="color:var(--accent);font-weight:600">${esc(x.handle)}</span></div>
       <div class="item-body">${esc(x.text)}</div>
+      ${urlBtn(x.link, 'View post')}
     </div>`).join('') || nothing();
 
   const comCount = (D.community.reddit||[]).length + (D.community.x||[]).length;
@@ -916,11 +942,12 @@ function render() {
     <div class="worth-item" ${itemAttrs(w)}>
       <div class="worth-row">
         <div class="worth-num">${w.num}</div>
-        <div class="worth-title"><a href="${w.link}" target="_blank">${esc(w.title)}</a></div>
+        <div class="worth-title">${esc(w.title)}</div>
       </div>
       <div class="worth-desc">${esc(w.desc)} ${tags(w.tags)}</div>
+      ${urlBtn(w.link, 'Open')}
       ${w.prompt ? `
-        <div class="prompt-box">
+        <div class="prompt-box" style="margin-top:10px">
           <div class="prompt-eyebrow">Try this prompt</div>
           <div class="prompt-text" id="wp-${w.num}">${esc(w.prompt)}</div>
           <button class="copy-btn" onclick="copyPrompt('wp-${w.num}',this)">Copy</button>
