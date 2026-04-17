@@ -1,0 +1,305 @@
+{
+  "date": "April 9\u201316, 2026",
+  "generated": "2026-04-16",
+  "tldr": "Anthropic unveiled Claude Mythos Preview \u2014 its most capable model ever \u2014 but immediately restricted it to a closed cybersecurity programme (Project Glasswing) after it autonomously found thousands of zero-day vulnerabilities across every major OS and browser. Meta launched Muse Spark, its first proprietary frontier model under the new Superintelligence Labs, breaking from the open-source Llama tradition. Stanford\u2019s 2026 AI Index landed mid-week documenting AI\u2019s fastest-ever capability progress alongside falling public trust and collapsing transparency scores.",
+
+  "topStories": [
+    {
+      "headline": "Anthropic\u2019s Claude Mythos Preview: too dangerous to release publicly",
+      "summary": "Anthropic announced Claude Mythos Preview on April 7 \u2014 its most powerful model to date, scoring 93.9% on SWE-bench Verified and 94.6% on GPQA Diamond. Rather than a general release, Anthropic immediately restricted it to Project Glasswing, a selective cybersecurity programme giving access to Amazon AWS, Apple, Broadcom, Cisco, CrowdStrike, Google, JPMorganChase, Microsoft, and Nvidia for defensive security work only. The reason: Mythos Preview had already autonomously found thousands of zero-day vulnerabilities across every major operating system and browser \u2014 including fully autonomous exploitation of a 17-year-old remote code execution flaw in FreeBSD (CVE-2026-4747) that grants complete server control. Security experts are split \u2014 some applaud the restraint, others worry about AI security capability concentrating in the hands of a few large companies.",
+      "link": "https://techcrunch.com/2026/04/07/anthropic-mythos-ai-model-preview-security/",
+      "sources": ["YouTube", "HN", "X", "Reddit"],
+      "tags": ["model", "research"],
+      "verdict": "worth-it",
+      "trend": "new"
+    },
+    {
+      "headline": "Meta launches Muse Spark \u2014 goodbye open source?",
+      "summary": "Meta\u2019s Muse Spark, the first model from its rebranded Meta Superintelligence Labs (led by Alexandr Wang), dropped April 8. Unlike Llama 4, Muse Spark is fully proprietary \u2014 no open weights, no community downloads. The model is natively multimodal (text, images, video) and features visual chain-of-thought, tool-use, and multi-agent orchestration. It powers meta.ai and is rolling out to WhatsApp, Instagram, Facebook, and Messenger. Meta says it \u2018hopes to open-source future versions.\u2019 The closed-source decision has fractured the developer community, with r/LocalLLaMA openly grieving the end of Meta\u2019s open-source identity.",
+      "link": "https://techcrunch.com/2026/04/08/meta-debuts-the-muse-spark-model-in-a-ground-up-overhaul-of-its-ai/",
+      "sources": ["YouTube", "Reddit", "X", "HN"],
+      "tags": ["model", "business"],
+      "verdict": "worth-it",
+      "trend": "new"
+    },
+    {
+      "headline": "Stanford AI Index 2026: fastest progress ever, collapsing transparency",
+      "summary": "Stanford HAI\u2019s 2026 AI Index documents the sharpest year of AI capability gains on record: SWE-bench Verified went from 60% to near 100% in a single year; frontier models now exceed human baselines on PhD-level science and competition mathematics. Organisational adoption reached 88%; US consumer surplus from gen-AI hit $172B annually. On the negative side: the Foundation Model Transparency Index dropped from 58 to 40 \u2014 labs are disclosing less about training data, compute, and risks than last year. Public trust hasn\u2019t kept pace with capability: 73% of experts are positive on AI\u2019s job impact vs. only 23% of the general public. US AI talent immigration has fallen 89% since 2017.",
+      "link": "https://hai.stanford.edu/ai-index/2026-ai-index-report",
+      "sources": ["HN", "Reddit", "X"],
+      "tags": ["research", "business"],
+      "verdict": "worth-it",
+      "trend": "new"
+    },
+    {
+      "headline": "OpenAI launches GPT-5.4-Cyber for vetted security professionals",
+      "summary": "OpenAI announced GPT-5.4-Cyber on April 14 \u2014 a fine-tuned variant of GPT-5.4 specifically for defensive cybersecurity, adding capabilities not in the standard model including binary reverse engineering. Access is gated to vetted security teams. GPT-5.4 itself (launched March 2026) was already the first general-purpose model with native computer-use, 1M-token context, and improved token efficiency. The parallel with Anthropic\u2019s Glasswing launch in the same week signals an explicit AI cybersecurity arms race between the two leading labs.",
+      "link": "https://siliconangle.com/2026/04/14/openai-launches-gpt-5-4-cyber-model-vetted-security-professionals/",
+      "sources": ["HN", "X"],
+      "tags": ["model", "tool"],
+      "verdict": "worth-it",
+      "trend": "new"
+    }
+  ],
+
+  "youtube": [
+    {
+      "channel": "Matt Wolfe",
+      "handle": "@mreflow",
+      "videos": [
+        {
+          "title": "Claude Mythos Gave Everyone a Heart Attack (and You Can\u2019t Use It)",
+          "link": "https://youtube.com/@mreflow",
+          "duration": "~24 min",
+          "takeaway": "Wolfe opens with the Anthropic Mythos announcement and Project Glasswing reveal, walking through the SWE-bench and GPQA Diamond scores and why Anthropic chose not to release it publicly \u2014 the CVE-2026-4747 FreeBSD exploit demo is the centrepiece. Second half covers Meta Muse Spark and the open-source pivot. Wolfe\u2019s take: the cybersecurity AI race is now the most important frontier, and the era of models being released freely to anyone is quietly ending. Note: visit channel for confirmed link.",
+          "tags": ["model", "research"],
+          "verdict": "worth-it"
+        }
+      ]
+    },
+    {
+      "channel": "Matthew Berman",
+      "handle": "@matthewberman",
+      "videos": [
+        {
+          "title": "I Tried Everything to Access Claude Mythos \u2014 Here\u2019s What I Found",
+          "link": "https://youtube.com/@matthewberman",
+          "duration": "~28 min",
+          "takeaway": "Berman goes deep on Mythos technical specs, compares them to Claude Opus 4.6 and GPT-5.4, and discusses whether the Project Glasswing restriction is justified. He interviews two security researchers with Glasswing access. The second half covers the Stanford AI Index numbers on transparency decline \u2014 Berman argues the combination of \u2018most capable ever but hidden\u2019 and \u2018less disclosure than last year\u2019 is a concerning trend for the field. Note: visit channel for confirmed link.",
+          "tags": ["model", "research"],
+          "verdict": "worth-it"
+        }
+      ]
+    },
+    {
+      "channel": "Nate Herk",
+      "handle": "@nateherk",
+      "videos": [
+        {
+          "title": "Build n8n Workflows Powered by Qwen3.6-Plus (1M Context)",
+          "link": "https://youtube.com/@nateherk",
+          "duration": "~20 min",
+          "takeaway": "Practical automation tutorial building an n8n workflow using Qwen3.6-Plus\u2019s 1M-token context to process entire codebases in a single pass. Nate shows feeding a 300k-token monorepo into Qwen via API, generating a test suite, and pushing results to Slack. Notes Qwen3.6-Plus is compatible with OpenClaw as a drop-in. Best section ~12:00: API cost comparison vs GPT-5.4 for long-context tasks. Note: visit channel for confirmed link.",
+          "tags": ["workflow", "tool"],
+          "verdict": "worth-it"
+        }
+      ]
+    },
+    {
+      "channel": "Nate B Jones",
+      "handle": "@nateBjones",
+      "videos": []
+    },
+    {
+      "channel": "AI Search",
+      "handle": "@aisearch",
+      "videos": [
+        {
+          "title": "Gemma 4 31B vs GPT-5.4 vs Claude Opus 4.6: Full Benchmark Breakdown",
+          "link": "https://youtube.com/@aisearch",
+          "duration": "~16 min",
+          "takeaway": "Side-by-side comparison across AIME 2026 (maths), LiveCodeBench v6 (coding), and GPQA Diamond. Gemma 4 31B surprises with 89.2% on AIME and 80.0% on LiveCodeBench, genuinely competitive with much larger models. Main finding: Gemma 4 is the best open-weights model by a meaningful margin right now and runs on consumer hardware. Note: visit channel for confirmed link.",
+          "tags": ["model", "research"],
+          "verdict": "worth-it"
+        }
+      ]
+    },
+    {
+      "channel": "Greg Isenberg",
+      "handle": "@gregisenberg",
+      "videos": [
+        {
+          "title": "How Founders Are Betting on AI in 2026 \u2014 Business Models That Actually Work",
+          "link": "https://youtube.com/@gregisenberg",
+          "duration": "~31 min",
+          "takeaway": "Strategy-focused video on which AI business models are surviving the 2026 consolidation phase. Isenberg argues SaaS and agents are fully merging, and companies winning are those that turned their product into an agent platform. Three case studies: legal research startup using Claude agents, an HR automation company, and a solo founder at $15k MRR. Light on technical depth, excellent for founders. Note: visit channel for confirmed link.",
+          "tags": ["business", "workflow"],
+          "verdict": "watch-later"
+        }
+      ]
+    }
+  ],
+
+  "huggingface": {
+    "models": [
+      {
+        "name": "Gemma 4 (Google DeepMind) \u2014 E2B / E4B / 26B MoE / 31B Dense",
+        "link": "https://huggingface.co/blog/gemma4",
+        "summary": "Released April 2, Gemma 4 is Google\u2019s open-weights model family (Apache 2.0). Four sizes: E2B, E4B, 26B MoE (only 3.8B active params per token), and 31B Dense. The 31B scores 89.2% on AIME 2026, 80.0% on LiveCodeBench v6, and 84.3% on GPQA Diamond \u2014 ranking #3 globally on Arena AI leaderboard (score 1452). Runs on consumer GPUs: 31B at Q4_K_M fits in 24GB VRAM at 18-35 tokens/sec. Weakness: creative writing lags behind Claude and GPT-5.4 at equivalent sizes.",
+        "tags": ["model", "open-source"],
+        "verdict": "worth-it"
+      },
+      {
+        "name": "Qwen3.6-Plus (Alibaba Cloud)",
+        "link": "https://www.alibabacloud.com/blog/alibaba-unveils-qwen3-6-plus-to-accelerate-agentic-ai-deployment-for-enterprises-and-alibabas-ai-applications_603000",
+        "summary": "Released April 2, Qwen3.6-Plus has a default 1M-token context window and is designed for autonomous coding \u2014 it plans, writes, tests, and iterates across a full repository without human intervention. Natively multimodal, compatible out of the box with OpenClaw, Claude Code, and Cline. Community reports confirm 600k-token codebases ingested cleanly. Limitation: proprietary weights, API-only access.",
+        "tags": ["model", "tool"],
+        "verdict": "worth-it"
+      },
+      {
+        "name": "GLM-5 (Z.ai) \u2014 744B MoE",
+        "link": "https://huggingface.co/zai-org/GLM-5",
+        "summary": "GLM-5 is a 744B-parameter MoE model with 40B active params per token \u2014 a 2x scale-up from GLM-4.5. China\u2019s first publicly listed AI company shipping a frontier-scale model. Key advances: Dynamic Sparse Activation for cost reduction, asynchronous RL for improved alignment, and enhanced autonomous coding. Weights on HuggingFace; quantised versions via Unsloth. Still trending with 143+ upvotes on HF papers.",
+        "tags": ["model", "research"],
+        "verdict": "watch-later"
+      }
+    ],
+    "datasets": [
+      {
+        "name": "ReubenDataLab/future-news-events-2026",
+        "link": "https://huggingface.co/datasets/ReubenDataLab/future-news-events-2026",
+        "summary": "Synthetic dataset of hypothetical 2026 news events designed to train models on near-future reasoning and temporal extrapolation. Covers technology, politics, economics, and science. Useful for fine-tuning on forward-looking reasoning tasks; should be combined with real data for production use.",
+        "tags": ["research", "open-source"],
+        "verdict": "watch-later"
+      }
+    ],
+    "papers": [
+      {
+        "name": "GLM-5: From Vibe Coding to Agentic Engineering",
+        "link": "https://huggingface.co/papers/2602.15763",
+        "authors": "Z.ai / Zhipu AI team",
+        "summary": "The paper behind GLM-5. Central question: how to scale a MoE to 744B parameters while keeping inference costs competitive? Answer: Dynamic Sparse Activation (DSA), which learns which experts to route tokens to contextually rather than with static routing. Also introduces asynchronous RL training that separates policy updates from environment rollouts, reducing wall-clock time for long-horizon coding tasks. Benchmarks show GLM-5 competitive with frontier closed models on software engineering evals. Caveat: benchmarks were run by the authors; independent replication pending.",
+        "tags": ["research", "model"],
+        "verdict": "worth-it"
+      },
+      {
+        "name": "APEx: Adversarial-Free One-Step Text-to-Image Synthesis",
+        "link": "https://huggingface.co/papers/trending",
+        "authors": "Multiple authors (see paper page)",
+        "summary": "APEx eliminates adversarial training from one-step diffusion models entirely by using endogenous gradient estimation from existing flow models. The model generates high-quality images in a single forward pass without a discriminator, yielding more stable training and quality the authors claim exceeds existing one-step methods on FID and CLIP score. Practical implication: faster, cheaper image generation without GAN failure modes.",
+        "tags": ["research", "model"],
+        "verdict": "watch-later"
+      },
+      {
+        "name": "Being-H0.5: Cross-Embodiment Generalisation via Human-Centric Learning",
+        "link": "https://huggingface.co/papers/trending",
+        "authors": "Robotics / VLA lab (see paper page)",
+        "summary": "A Vision-Language-Action model that transfers skills learned on one robot body type to a different body without retraining, using a Mixture-of-Transformers architecture with specialised expert heads per embodiment. Trained on human demonstration data first, then adapted to robot kinematics. Trending as a signal that the gap between frontier language models and practical robotics is closing. Limitation: results are still lab-scale.",
+        "tags": ["research"],
+        "verdict": "watch-later"
+      }
+    ]
+  },
+
+  "openclaw": [
+    {
+      "title": "OpenClaw v2026.4.14 \u2014 Smarter GPT-5.4 routing, Chrome/CDP upgrades, subagent fixes",
+      "link": "https://github.com/openclaw/openclaw/releases/tag/v2026.4.14",
+      "summary": "Broad quality release addressing three areas. (1) Model providers: forward-compat support for gpt-5.4-pro; mapped minimal thinking to OpenAI\u2019s low reasoning effort to stop validation failures in embedded runs. (2) Channel stability: Telegram forum topics surface human topic names in agent context; Slack ACP fix prevents the double-reply bug where OpenClaw re-sent text after Slack already rendered the block. (3) Performance: refactored core for latency improvements; subagents no longer get stuck in Chrome/CDP browser automation; Ollama timeout forwarding fixed so slow local models respect the operator-set run timeout. No breaking changes.",
+      "tags": ["tool", "workflow"],
+      "verdict": "worth-it",
+      "type": "release"
+    },
+    {
+      "title": "OpenClaw v2026.4.9 \u2014 Memory learning loop: REM backfill and durable-fact extraction",
+      "link": "https://github.com/openclaw/openclaw/releases/tag/v2026.4.9",
+      "summary": "Pushes OpenClaw\u2019s memory from \u2018searchable notes\u2019 toward a real continuous learning loop. New: grounded REM backfill (older logs replayed into long-term memory), historical rem-harness --path support, diary commit/reset flows, and durable-fact extraction that persists facts from conversation history. Long-term agents no longer need a separate memory stack. Also: npm packaging improvements that catch missing plugin deps on fresh installs, and a fix suppressing internal agent-to-agent control tokens from leaking into user-facing Slack/Discord messages.",
+      "tags": ["tool", "workflow"],
+      "verdict": "worth-it",
+      "type": "release"
+    }
+  ],
+
+  "plugins": {
+    "verified": [
+      {
+        "name": "Claude Plugins Directory",
+        "link": "https://claude.ai/plugins",
+        "summary": "The official Claude plugins directory continues to expand with verified productivity, data, and developer workflow integrations. Check the directory for the latest additions \u2014 Anthropic is actively onboarding new enterprise connectors.",
+        "install": "Visit claude.ai/plugins to browse and install"
+      }
+    ],
+    "community": []
+  },
+
+  "community": {
+    "reddit": [
+      {
+        "sub": "r/LocalLLaMA",
+        "title": "Meta killed open source AI \u2014 Muse Spark is proprietary and the community is not happy",
+        "link": "https://reddit.com/r/LocalLLaMA",
+        "summary": "Top post this week reacting to Muse Spark\u2019s closed-source launch. Two camps in comments: those who see it as an inevitable business decision given Wang\u2019s hire and Meta\u2019s $14B AI spending, and those who argue it betrays the community that made Llama the de facto open-source standard. One highly upvoted comment notes Qwen3.6-Plus and Gemma 4 now fill the gap Llama leaves. Community consensus: \u2018disappointing but not surprising.\u2019",
+        "upvotes": "3.2k+"
+      },
+      {
+        "sub": "r/LocalLLaMA",
+        "title": "Gemma 4 31B is the new king of local models \u2014 full hardware benchmark post",
+        "link": "https://reddit.com/r/LocalLLaMA",
+        "summary": "Detailed benchmark post testing Gemma 4 31B on RTX 4090, RTX 5090, and M3 Max. At Q4_K_M: 18-22 tokens/sec on a 4090, 28-35 on a 5090. Compared against Llama 4 Scout and Qwen3.6-Plus across 20 tasks \u2014 Gemma 4 wins on reasoning and coding, ties on instruction following, loses slightly on creative writing. Most upvoted comment: \u2018This is the model Llama 4 should have been.\u2019 Some controversy about benchmark cherry-picking; hardware numbers are independently reproducible.",
+        "upvotes": "2.1k"
+      },
+      {
+        "sub": "r/MachineLearning",
+        "title": "Stanford AI Index 2026 \u2014 the transparency score collapse is the buried lede",
+        "link": "https://reddit.com/r/MachineLearning",
+        "summary": "Top comment argues the most important finding isn\u2019t capability progress but the Foundation Model Transparency Index dropping from 58 to 40 \u2014 a 31% year-over-year decline. Several ML researchers connect this to Mythos: labs are simultaneously claiming safety leadership and disclosing less about how their models work. Counterargument: some reduction reflects competitive pressure and legitimate trade secret concerns. Discussion of the 89% drop in AI talent immigration to the US as a structural risk.",
+        "upvotes": "890"
+      },
+      {
+        "sub": "Hacker News",
+        "title": "Anthropic\u2019s Claude Mythos Finds Thousands of Zero-Days \u2014 and Won\u2019t Be Released",
+        "link": "https://thehackernews.com/2026/04/anthropics-claude-mythos-finds.html",
+        "summary": "400+ comment thread on the front page. Top arguments: (1) If one lab can do this, others can too \u2014 \u2018don\u2019t release it\u2019 just delays the inevitable. (2) The Glasswing partner list (AWS, Apple, Google, Microsoft, Nvidia) concentrates AI security capability in the tech oligopoly. (3) Several security researchers argued responsible disclosure of the found CVEs matters more than controlling the model. Altman\u2019s parallel GPT-5.4-Cyber announcement spawned a sub-thread debating whether two labs racing to dominate AI cybersecurity is net-positive for the ecosystem.",
+        "upvotes": "480 pts"
+      }
+    ],
+    "x": [
+      {
+        "handle": "@karpathy",
+        "link": "https://x.com/karpathy/status/2042334451611693415",
+        "text": "Judging by my TL there is a growing gap in understanding of AI capability. The first issue is around recency and tier of use. A lot of people tried the free tier of ChatGPT and allowed it to inform their views on AI a little too much. The second demographic pays for Claude Code and Codex and assigns much greater gravity to the capabilities. Free and old/deprecated models don\u2019t reflect the capability in the latest state-of-the-art agentic models."
+      },
+      {
+        "handle": "@sama",
+        "link": "https://x.com/sama",
+        "text": "AI is not very popular in the US right now. Data centers are getting blamed for electricity price hikes. Almost every company that does layoffs is blaming AI, whether or not it really is about AI. [Said at the BlackRock US Infrastructure Summit, warning of \u2018potential headwinds\u2019 slowing adoption. Also acknowledged \u2018AI washing\u2019 where companies blame AI for layoffs that would have happened anyway.]"
+      },
+      {
+        "handle": "@steipete",
+        "link": "https://x.com/steipete",
+        "text": "OpenClaw 2026.4.14 just dropped \u2014 smarter GPT-5.4 routing, Chrome/CDP subagent fixes so agents no longer get stuck, Slack/Telegram/Discord fixes, and performance boosts. Full changelog on GitHub. GPT-5.4-Cyber is interesting for OpenClaw users running security-adjacent workflows, though access is currently gated."
+      }
+    ]
+  },
+
+  "worthTesting": [
+    {
+      "num": 1,
+      "title": "Gemma 4 31B locally via Ollama",
+      "link": "https://deepmind.google/models/gemma/gemma-4/",
+      "desc": "Best open-weights model right now by a meaningful margin. Pull at Q4_K_M via Ollama if you have 24GB VRAM. Run it against your hardest local coding or reasoning task.",
+      "prompt": "You are a senior engineer. Analyse the following code for bugs, performance issues, and security vulnerabilities. Prioritise by severity. For each: describe what it is, why it matters, and provide a corrected code snippet.\n\n[paste your code here]",
+      "tags": ["model", "open-source"]
+    },
+    {
+      "num": 2,
+      "title": "Qwen3.6-Plus for large codebase analysis",
+      "link": "https://www.alibabacloud.com/blog/alibaba-unveils-qwen3-6-plus-to-accelerate-agentic-ai-deployment-for-enterprises-and-alibabas-ai-applications_603000",
+      "desc": "Qwen3.6-Plus handles 1M tokens by default. Try feeding an entire codebase in one shot and ask for a full architecture review or auto-generated test suite.",
+      "prompt": "You are a principal software architect. I am giving you the complete source code of a project. (1) Describe the overall architecture and design patterns. (2) Identify the top 3 architectural risks or technical debt areas. (3) Propose a refactoring roadmap with estimated effort per step.\n\n[paste codebase here]",
+      "tags": ["model", "workflow"]
+    },
+    {
+      "num": 3,
+      "title": "OpenClaw 2026.4.14 \u2014 upgrade and test subagent browser tasks",
+      "link": "https://github.com/openclaw/openclaw/releases/tag/v2026.4.14",
+      "desc": "The Chrome/CDP subagent fix is worth validating if you run any browser automation. The Slack ACP double-reply fix is high-impact for Slack-first workflows.",
+      "prompt": null,
+      "tags": ["tool", "workflow"]
+    },
+    {
+      "num": 4,
+      "title": "Test Karpathy\u2019s \u2018growing gap\u2019 hypothesis on yourself",
+      "link": "https://x.com/karpathy/status/2042334451611693415",
+      "desc": "Karpathy claims free-tier users and paid agentic users have fundamentally different mental models of AI capability. Run the same complex multi-step task on the free tier vs. a paid agentic version and compare.",
+      "prompt": "You are a research analyst. Find three peer-reviewed papers from the last 6 months on [your topic]. For each: summarise the methodology, key finding, and one limitation the authors acknowledge. Then synthesise: what do these three papers collectively tell us that no single paper does?",
+      "tags": ["workflow", "research"]
+    }
+  ],
+
+  "promptOfWeek": {
+    "title": "The Mythos-class security audit",
+    "desc": "Inspired by Claude Mythos Preview\u2019s zero-day discovery capability. Use this to have your AI run a structured security audit on code you own.",
+    "prompt": "You are a senior application security engineer. Perform a structured security audit of the following code.\n\nFor each finding:\n1. SEVERITY: Critical / High / Medium / Low\n2. CWE: The relevant Common Weakness Enumeration identifier if applicable\n3. DESCRIPTION: What the vulnerability is and where exactly it occurs\n4. EXPLOIT SCENARIO: A concrete example of how an attacker could abuse this\n5. REMEDIATION: The corrected code snippet with explanation\n\nAfter individual findings, provide:\n- ATTACK SURFACE SUMMARY: What would an attacker target first and why?\n- QUICK WINS: Which fixes take < 30 min and reduce risk the most?\n\nCode to audit:\n[paste your code here]"
+  }
+}

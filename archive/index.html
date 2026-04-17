@@ -47,16 +47,17 @@
     </div>
   </main>
   <script>
-    // Issues are added here automatically by the weekly task
-    // Format: { date: "2026-04-20", label: "Week of April 14–20, 2026", file: "AI-Digest-2026-04-20.html" }
+    // Issues are prepended here automatically by the weekly task.
+    // Format: { date: "YYYY-MM-DD", label: "Week of ..." }
+    // Links go to /?d=YYYY-MM-DD so index.html loads archive/YYYY-MM-DD.json
     const ISSUES = [
-      { date: "2026-04-16", label: "Week of April 9–16, 2026", file: "AI-Digest-2026-04-16.html" }
+      { date: "2026-04-16", label: "Week of April 9\u201316, 2026" }
     ];
 
     const list = document.getElementById('list');
     if (ISSUES.length) {
       list.innerHTML = ISSUES.map(i => `
-        <a class="issue" href="${i.file}">
+        <a class="issue" href="/?d=${i.date}">
           <div>
             <div class="issue-date">${i.label}</div>
             <div class="issue-label">${i.date}</div>
