@@ -1,0 +1,344 @@
+{
+  "date": "April 21–27, 2026",
+  "generated": "2026-04-27",
+  "tldr": "OpenAI's GPT-5.5 launched April 23 as the first fully retrained base model since GPT-4.5, immediately topping every public agentic benchmark and sparking the ‘Big Model Feel’ phenomenon across developer communities. SpaceX stunned the industry by securing a $60B option to acquire coding platform Cursor, positioning Elon Musk’s post-xAI empire as a serious challenger to Anthropic and OpenAI in the agentic coding race. DeepSeek open-sourced V4 Pro and Flash with 1M-token context under MIT license the same week, keeping the open-source frontier within striking distance of proprietary leaders.",
+
+  "topStories": [
+    {
+      "headline": "OpenAI releases GPT-5.5 — agentic by design, record benchmarks",
+      "summary": "OpenAI launched GPT-5.5 (‘Spud’) on April 23 to ChatGPT Plus, Pro, Business, and Enterprise users, with API access arriving April 24. It is the first fully retrained foundation model since GPT-4.5, rebuilt from the ground up for agentic work rather than chat. Key benchmark scores: Terminal-Bench 2.0 82.7% (first place across all public models), SWE-Bench Pro 58.6%, OSWorld-Verified 78.7%, GDPval 84.9%, MRCR v2 at 1M tokens 74.0% (up from 36.6% for GPT-5.4). API pricing doubled from $2.50/$15 to $5/$30 per million input/output tokens, but GPT-5.5 uses approximately 40% fewer output tokens on equivalent Codex tasks, partially offsetting the increase. The model processes text, images, audio, and video in a unified architecture. OpenAI also launched a Bio Bug Bounty for GPT-5.5 — $25,000 to the first researcher who finds a universal jailbreak on the model’s five-question biosafety challenge, running April 28–July 27. Community reception on Reddit and r/LocalLLaMA coined the phrase ‘Big Model Feel’ for the qualitative step-change users noticed immediately.",
+      "link": "https://openai.com/index/introducing-gpt-5-5/",
+      "sources": ["YouTube", "HN", "Reddit", "X"],
+      "tags": ["model", "tool"],
+      "verdict": "worth-it",
+      "trend": "new"
+    },
+    {
+      "headline": "SpaceX secures $60B option to acquire Cursor — agentic coding turf war begins",
+      "summary": "SpaceX confirmed on April 21 that it has an agreement giving it the option to acquire AI coding platform Cursor for $60 billion, or pay a $10 billion collaboration fee if it opts not to buy. The deal emerged after Cursor was closing a $2 billion funding round at a $50 billion valuation — SpaceX pre-empted that round with its offer. The two companies will jointly build coding and knowledge-work AI using SpaceX’s Colossus supercomputer (equivalent to one million H100 GPUs). SpaceX, which recently merged with xAI, is delaying the full acquisition until after its IPO this summer to avoid updating confidential financial filings before the listing. The HN thread on April 22 drew 962 comments, with the top debates centring on Musk’s conflicts of interest, whether Cursor’s valuation makes sense post-GPT-5.5, and what the deal means for Cursor’s existing Microsoft/GitHub partnership.",
+      "link": "https://techcrunch.com/2026/04/21/spacex-is-working-with-cursor-and-has-an-option-to-buy-the-startup-for-60-billion/",
+      "sources": ["HN", "X", "YouTube"],
+      "tags": ["business", "tool"],
+      "verdict": "worth-it",
+      "trend": "new"
+    },
+    {
+      "headline": "DeepSeek open-sources V4 Pro and Flash with 1M-token context, MIT licence",
+      "summary": "DeepSeek released DeepSeek-V4-Pro and DeepSeek-V4-Flash on April 24, both open-source under MIT. V4-Pro has 1.6 trillion total parameters (49B active), V4-Flash has 284B total (13B active). Both support 1M-token context as the default across all services and a Thinking/Non-Thinking mode toggle. The architecture introduces a hybrid attention mechanism (Compressed Sparse Attention + Heavily Compressed Attention) that reduces single-token inference FLOPs by 73% and KV cache usage by 90% compared to DeepSeek-V3 at the 1M-token context length. V4-Flash is priced at $0.14/$0.28 per million tokens in/out; V4-Pro at $1.74/$3.48. Legacy deepseek-chat and deepseek-reasoner retire July 24, 2026. Community consensus is that V4-Pro ‘closes the gap’ with proprietary frontier models on STEM and coding while remaining the most capable open model with 1M context.",
+      "link": "https://api-docs.deepseek.com/news/news260424",
+      "sources": ["YouTube", "HN", "Reddit"],
+      "tags": ["model", "open-source"],
+      "verdict": "worth-it",
+      "trend": "new"
+    },
+    {
+      "headline": "Google unveils 8th-gen TPUs: dedicated training and inference chips for the agentic era",
+      "summary": "Google announced two purpose-built 8th-generation TPUs at Google Cloud Next on April 22: TPU 8t (training) and TPU 8i (inference) — the first time Google has split its flagship accelerator into specialised chips. TPU 8t scales to 9,600 chips per superpod delivering 121 ExaFLOPS FP4 per pod, with nearly 3x the compute performance of the prior Ironwood generation and 2 petabytes of shared HBM. Google can link more than 134,000 TPU 8t chips in a single fabric via the Virgo Network. TPU 8i is designed for inference with 288GB HBM and 384MB on-chip SRAM per chip, delivering 80% better performance-per-dollar for inference than Ironwood. Both chips target the demands of AI agents and reach general availability later in 2026.",
+      "link": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/google-cloud/eighth-generation-tpu-agentic-era/",
+      "sources": ["HN", "YouTube"],
+      "tags": ["tool", "research"],
+      "verdict": "watch-later",
+      "trend": "new"
+    },
+    {
+      "headline": "Amateur solves 60-year-old Erdős problem with a single GPT-5.4 Pro prompt",
+      "summary": "A story published April 26 in Scientific American reported that amateur mathematician Joseph Howlett resolved an Erdős combinatorics conjecture open for six decades using a single GPT-5.4 Pro prompt. Terence Tao called it ‘a nice achievement’ while noting the long-term significance ‘remains unclear’: the model found the key algebraic manoeuvre but could not verify its own proof or explain the underlying intuition. The story reignited debates on HN about whether frontier model capability in formal reasoning now exceeds that of most working mathematicians for routine open problems.",
+      "link": "https://www.techmeme.com/260426/i10",
+      "sources": ["HN", "X"],
+      "tags": ["research", "model"],
+      "verdict": "worth-it",
+      "trend": "new"
+    },
+    {
+      "headline": "Anthropic ecosystem week: $40B Google deal, NEC partnership, 200+ lifestyle connectors",
+      "summary": "Three major Anthropic announcements landed this week. First, Google committed up to $40 billion in Anthropic — $10 billion immediately at a $350 billion valuation, with $30 billion contingent on performance targets — deepening an already-substantial partnership days after Amazon’s separate $25 billion commitment. Anthropic’s annual run-rate revenue has surpassed $30 billion, up from $9 billion at end-2025. Second, Anthropic and NEC Corporation struck a strategic partnership deploying Claude (Opus 4.7 and Claude Code) to 30,000 NEC employees, with joint products for Japanese finance, manufacturing, and local government. Third, Claude’s connector directory expanded to 200+ apps adding lifestyle services: AllTrails, Audible, Booking.com, Instacart, Intuit TurboTax, Credit Karma, Resy, Spotify, StubHub, Taskrabbit, TripAdvisor, Uber, Uber Eats, and Viator. User data from connectors is not used for training.",
+      "link": "https://www.reuters.com/business/google-plans-invest-up-40-billion-anthropic-bloomberg-news-reports-2026-04-24/",
+      "sources": ["YouTube", "X"],
+      "tags": ["business", "tool"],
+      "verdict": "worth-it",
+      "trend": "up"
+    }
+  ],
+
+  "youtube": [
+    {
+      "channel": "Matt Wolfe",
+      "handle": "@mreflow",
+      "videos": [
+        {
+          "title": "All The AI News You Missed From The Past Week (Full Breakdown)",
+          "link": "https://www.youtube.com/watch?v=jsP-eRriC0k",
+          "duration": "~30 min",
+          "takeaway": "Matt’s April 24 weekly wrap-up covers every major story of the week: GPT-5.5 launch and benchmark breakdown, SpaceX-Cursor $60B deal and its implications for agentic coding, DeepSeek V4 Pro and Flash open-source release, Google Cloud Next highlights including 8th-gen TPUs, OpenAI Workspace Agents in ChatGPT for teams, Anthropic’s lifestyle app connectors (Spotify, Uber, Instacart, 12 more), the Claude Code quality-regression postmortem (three separate bugs degraded output quality between March 4 and April 16, all now fixed), and the Kimi K2.6 open-source drop. Companion news coverage is available at futuretools.io/news.",
+          "tags": ["model", "tool", "workflow"],
+          "verdict": "worth-it"
+        }
+      ]
+    },
+    {
+      "channel": "Nate B Jones",
+      "handle": "@NateBJones",
+      "videos": [
+        {
+          "title": "Your AI Stack Isn’t Ready for Claude Mythos",
+          "link": "https://www.youtube.com/watch?v=hV5_XSEBZNg",
+          "duration": "~20 min",
+          "takeaway": "Nate argues that the wave of AI capability exemplified by Anthropic’s unreleased Mythos model (capable of autonomous, large-scale vulnerability discovery) exposes a deeper problem: most enterprise AI stacks were architected for chat, not for autonomous agents that can make real changes in the world. The video walks through four patterns Nate sees in teams that are ahead of the curve: capability-gated access controls, agent identity separation from human identity, explicit rollback checkpoints, and async human-in-the-loop escalation rather than blocking approval flows. He demos each pattern applied to a Claude Code agentic loop with full write access to a production codebase.",
+          "tags": ["workflow", "tool"],
+          "verdict": "worth-it"
+        }
+      ]
+    },
+    {
+      "channel": "Nate Herk",
+      "handle": "@nateherk",
+      "videos": [
+        {
+          "title": "I Built a Full Website With Seedance 2.0 + Claude Code (Free Template + n8n)",
+          "link": "https://www.youtube.com/@nateherk",
+          "duration": "~25 min",
+          "takeaway": "Nate demonstrates using Seedance 2.0’s video generation (looping background videos for hero sections) combined with Claude Code to scaffold and style a complete modern marketing website from a single brief. He shows the n8n workflow that ties the two together: Seedance generates the video asset, Claude Code writes the HTML/CSS/JS structure, and n8n handles asset transfer and deployment to a static host. The free template is available in his Skool AI Automation Society community (305k+ members). Useful for agencies wanting to productise AI-generated site builds.",
+          "tags": ["workflow", "tool"],
+          "verdict": "worth-it"
+        }
+      ]
+    },
+    {
+      "channel": "Greg Isenberg",
+      "handle": "@GregIsenberg",
+      "videos": [
+        {
+          "title": "How AI-Native Product & Design Teams Work (Live Workshop)",
+          "link": "https://www.youtube.com/@GregIsenberg",
+          "duration": "~60 min",
+          "takeaway": "Greg hosted a free live workshop on April 23 walking through how product and design teams should restructure themselves around AI tooling in 2026. The core argument: AI-native teams don’t use AI as a step in the existing process — they rebuild the process around AI output, then apply human taste and judgment at the end. He demos how his Late Checkout team generates product specifications, UI mocks, and user testing materials almost entirely through AI pipelines, with humans making go/no-go calls rather than generating the raw material. Also covers which roles are collapsing (mid-level visual designers, junior PMs) and which are expanding (taste-makers, AI system architects, community builders).",
+          "tags": ["workflow", "business"],
+          "verdict": "watch-later"
+        }
+      ]
+    },
+    {
+      "channel": "Matthew Berman",
+      "handle": "@matthew_berman",
+      "videos": [
+        {
+          "title": "Anthropic’s PR Nightmare: Opaque Quotas, Shifting Policies, and OpenAI’s Timing",
+          "link": "https://www.youtube.com/@matthew_berman",
+          "duration": "~18 min",
+          "takeaway": "Published around April 15–16, this video from Matthew Berman became the most-watched AI commentary of the week once GPT-5.5 dropped and the contrast was stark. Berman argues that Anthropic’s opaque usage quota system, frequently-shifting acceptable-use policies, and unclear communication have been quietly handing OpenAI a PR advantage — even as Claude’s technical performance leads on several benchmarks. He draws on personal experience of Claude Code quota interruptions and community reports of inconsistent enforcement. The video surged in views after GPT-5.5’s release reignited the ‘which lab do developers trust more’ debate.",
+          "tags": ["business", "tool"],
+          "verdict": "watch-later"
+        }
+      ]
+    }
+  ],
+
+  "huggingface": {
+    "models": [
+      {
+        "name": "Kimi-K2.6 (moonshotai/Kimi-K2.6)",
+        "link": "https://huggingface.co/moonshotai/Kimi-K2.6",
+        "summary": "Released April 20 by Moonshot AI. A 1-trillion-parameter Mixture-of-Experts model with only 32B parameters active per token (384 expert networks, 8 active per prompt). Supports 12-hour autonomous coding sessions, scales to 300 simultaneous sub-agents executing 4,000 coordinated steps, and is natively multimodal. Benchmark highlights: 54.0% on Humanity’s Last Exam with tools (beating GPT-5.4 at 52.1% and Claude Opus 4.6 at 53.0%), 58.6 on SWE-Bench Pro, 76.7 on SWE-bench Multilingual, 83.2 on BrowseComp, 93.2 on Math Vision with Python. Released under Modified MIT License. Community tests confirm it is the leading open-weights model for complex multi-step agentic coding this week, with particular strength in Rust and Go.",
+        "tags": ["model", "open-source"],
+        "verdict": "worth-it"
+      },
+      {
+        "name": "Qwen3.6-27B (Qwen/Qwen3.6-27B)",
+        "link": "https://huggingface.co/Qwen/Qwen3.6-27B",
+        "summary": "Released April 22 by Alibaba’s Qwen team. A 27-billion-parameter dense model under Apache 2.0 that outperforms the previous-generation Qwen3.5-397B-A17B (14.8x larger MoE) across every major coding benchmark. Key scores: SWE-bench Verified 77.2, SWE-bench Pro 53.5 (beating the 397B at 50.9), Terminal-Bench 2.0 59.3 (matching Claude Opus 4.5), SkillsBench 48.2% vs. the 397B’s 30.0%. Native context 262,144 tokens extensible to 1,010,000 tokens. Runs at ~80 tokens/sec on a single RTX 5090 with 218k context. Community consensus: best coding model that fits on consumer hardware, with 888 upvotes and 407 comments on HN.",
+        "tags": ["model", "open-source"],
+        "verdict": "worth-it"
+      },
+      {
+        "name": "DeepSeek-V4-Pro and DeepSeek-V4-Flash",
+        "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro",
+        "summary": "Released April 24. V4-Pro: 1.6T total parameters, 49B active. V4-Flash: 284B total, 13B active. Both use a novel hybrid attention mechanism (Compressed Sparse Attention + Heavily Compressed Attention) that cuts 1M-context FLOPs by 73% and KV cache by 90% vs. DeepSeek-V3. Both support Thinking and Non-Thinking modes with 1M-token context by default. MIT licensed. V4-Flash priced at $0.14/$0.28 per million tokens in/out; V4-Pro at $1.74/$3.48. Legacy deepseek-chat and deepseek-reasoner retire July 24, 2026. V4-Pro is considered the strongest open model for STEM reasoning and world knowledge; V4-Flash is praised as the most capable affordable workhorse available.",
+        "tags": ["model", "open-source"],
+        "verdict": "worth-it"
+      }
+    ],
+    "datasets": [],
+    "papers": [
+      {
+        "name": "ml-intern: Open-Source AI Agent for LLM Post-Training Automation",
+        "link": "https://github.com/huggingface/ml-intern",
+        "authors": "Hugging Face (cmpatino et al.)",
+        "summary": "Released April 21. ml-intern is an open-source AI agent built on the smolagents framework that automates end-to-end LLM post-training workflows. The agent autonomously browses arXiv and HuggingFace Papers for relevant methodology, discovers and formats datasets from the Hub, executes training scripts, runs iterative evaluations, and produces a report. In the official launch demo it took Qwen3-1.7B from 10% to 32% on GPQA Diamond in under 10 hours — outperforming Claude Code’s best result of 22.99% on the same task. It also achieved +60% improvement on HealthBench. Available as CLI (pip install ml-intern) and web app. Requires a HuggingFace token with write access for Hub uploads. Significant for smaller labs who lack engineering resources for manual post-training pipeline construction.",
+        "tags": ["tool", "research", "open-source"],
+        "verdict": "worth-it"
+      },
+      {
+        "name": "MultiWorld: Unified Multi-Agent Multi-View World Modeling",
+        "link": "https://huggingface.co/papers/2604.10234",
+        "authors": "University of Hong Kong",
+        "summary": "Published April 20. Addresses a core limitation in multi-agent systems: existing world models handle either multiple agents or multiple camera views but not both simultaneously and consistently. MultiWorld proposes a unified framework conditioning on the full set of agent states and camera extrinsics, learning a joint latent representation that allows accurate simulation of any agent’s trajectory from any viewpoint. Reduces average prediction error by 31% on multi-robot manipulation benchmarks vs. per-agent, per-view baselines. Enables cross-view consistency checks that can detect agent collisions before they occur. Applications include autonomous vehicle fleets, multi-camera robotics, and RL simulation environments.",
+        "tags": ["research", "model"],
+        "verdict": "watch-later"
+      },
+      {
+        "name": "Over-Editing in LLM Code Assistants: Causes, Measurement, and Mitigations",
+        "link": "https://nrehiew.github.io/blog/minimal_editing/",
+        "authors": "Independent researcher (nrehiew)",
+        "summary": "Landed on HN April 22 with 385 upvotes and 222 comments. Defines ‘over-editing’ as a model modifying code beyond what is strictly necessary to satisfy the user’s request, and proposes a formal metric: edit excess ratio (lines changed by model vs. minimal diff to satisfy intent). Benchmarks five frontier models. GPT-5.5 and Claude Opus 4.7 both over-edit significantly on complex refactors; smaller models (Qwen3.6-27B, Claude Haiku) trend closer to minimal. The HN discussion raised the hypothesis that over-editing is a fundamental RLHF artifact: models rewarded for ‘helpfulness’ learn to do more, not less. Practical takeaway: if over-editing is a problem in your workflow, smaller models or explicit instruction constraints may outperform frontier models on targeted edits.",
+        "tags": ["research", "tool"],
+        "verdict": "worth-it"
+      }
+    ]
+  },
+
+  "openclaw": [
+    {
+      "title": "OpenClaw 2026.4.24: Google Meet, Full-Agent Voice Loops, DeepSeek V4",
+      "link": "https://blockchain.news/ainews/openclaw-2026-4-24-update-full-agent-voice-calls-deepseek-v4-flash-and-pro-and-smarter-browser-automation-analysis-and-business-impact",
+      "summary": "The April 24 release is the larger of the two this week. Google Meet joins as a bundled participant plugin: personal Google auth, Chrome/Twilio realtime sessions, paired-node Chrome support, and artifact/attendance exports. DeepSeek V4 Flash and V4 Pro are now in the bundled model catalog, with V4 Flash set as the new onboarding default. Full-agent voice loops: Talk, Voice Call, and Google Meet sessions can now route audio through the full OpenClaw agent with tool access, enabling voice-triggered agentic actions rather than a stripped-down voice model. Browser automation improvements: coordinate-level clicks, longer default action budgets, per-profile headless overrides, and steadier tab reuse/recovery. Breaking change: legacy Codex OAuth credential auto-import from ~/.codex has been removed; browser login or device pairing is now required on first setup.",
+      "tags": ["tool", "workflow"],
+      "verdict": "worth-it",
+      "type": "release"
+    },
+    {
+      "title": "OpenClaw 2026.4.22: xAI Integration, Model Management, WhatsApp & Stability",
+      "link": "https://www.xugj520.cn/en/archives/openclaw-release-2026-stable-ai-agents.html",
+      "summary": "The April 22 release adds full xAI provider support: Grok image generation (grok-imagine-image and grok-imagine-image-pro with reference-image editing), text-to-speech (six voices, MP3/WAV/PCM/G.711 output), and speech-to-text including real-time transcription for voice call streams. Also new: Deepgram, ElevenLabs, and Mistral gain real-time STT for voice streams; ElevenLabs adds Scribe v2 batch transcription. Dynamic model management: /models add <provider> <modelId> registers a new model without a Gateway restart. Re-authenticating a provider now merges new defaults rather than wiping existing config. WhatsApp gains configurable reply quoting and per-group/per-contact system prompts. Session list now supports mailbox-style filters (by label, agent name, keyword). Major bug fixes: WhatsApp duplicate messages (7-12x sends on reconnect) resolved; Slack streaming reply loss on Connect streams fixed; Discord /new crash in partial threads patched; Ollama /think off infinite idle fixed. Plugin loading 82–90% faster via Jiti on supported runtimes.",
+      "tags": ["tool", "workflow"],
+      "verdict": "worth-it",
+      "type": "release"
+    }
+  ],
+
+  "plugins": {
+    "verified": [
+      {
+        "name": "Claude Lifestyle Connectors (Spotify, Uber, Instacart + 12 more)",
+        "link": "https://claude.com/blog/connectors-for-everyday-life",
+        "summary": "Anthropic expanded Claude’s connector directory on April 23 to include 15 new everyday consumer apps: AllTrails, Audible, Booking.com, Instacart, Intuit TurboTax, Intuit Credit Karma, Resy, Spotify, StubHub, Taskrabbit, Thumbtack, TripAdvisor, Uber, Uber Eats, and Viator. The directory now exceeds 200 total connectors. Claude dynamically suggests relevant apps mid-conversation and can chain multiple services in a single request. User data from connected apps is not used for model training; Claude confirms before making purchases or bookings. Available in Claude.ai for all plans.",
+        "install": "claude.ai → Settings → Connectors → Browse"
+      },
+      {
+        "name": "Claude + Spotify Integration",
+        "link": "https://newsroom.spotify.com/2026-04-23/claude-integration/",
+        "summary": "Spotify’s dedicated Claude integration launched April 23 separately from the broader connector update. Both Free and Premium users can connect their Spotify account inside Claude for personalised music and podcast recommendations based on listening history. Premium subscribers can describe a mood or vibe to generate a custom playlist. Claude supports Spotify Connect, enabling device switching without leaving the conversation. Spotify confirmed it does not share audio content with Anthropic for training. Available globally on web, iOS, Android, and desktop.",
+        "install": "Open Claude.ai → Connect Spotify in the connector sidebar"
+      }
+    ],
+    "community": [
+      {
+        "name": "ml-intern — Automated LLM Post-Training Agent",
+        "author": "Hugging Face",
+        "link": "https://github.com/huggingface/ml-intern",
+        "summary": "Open-source AI agent that automates the full LLM post-training loop: literature search, dataset discovery, training script execution, iterative evaluation, and reporting. Released April 21. Demonstrated +22 points GPQA improvement in 10 hours from a raw base model, outperforming Claude Code on the same benchmark. Install: pip install ml-intern. Requires HuggingFace token with write access.",
+        "tags": ["tool", "research", "open-source"],
+        "validated": true
+      },
+      {
+        "name": "OpenAI Privacy Filter (open-weight PII redaction)",
+        "author": "OpenAI",
+        "link": "https://openai.com/index/introducing-openai-privacy-filter/",
+        "summary": "1.5B-parameter model (50M active parameters) released April 22 under Apache 2.0 for on-device PII detection and redaction. Achieves 97.43% F1 on PII-Masking-300k. Detects eight PII categories: names, addresses, emails, phone numbers, SSNs, credit cards, IP addresses, API keys. Supports 128k token context. Available on HuggingFace and GitHub. Useful as a pre-processing step before sending data to cloud LLMs or as a compliance layer in RAG pipelines.",
+        "tags": ["tool", "open-source"],
+        "validated": true
+      }
+    ]
+  },
+
+  "community": {
+    "reddit": [
+      {
+        "sub": "r/MachineLearning",
+        "title": "GPT-5.5 ‘Big Model Feel’ — real capability jump or great UX polish?",
+        "link": "https://www.reddit.com/r/MachineLearning/",
+        "summary": "The week’s most-discussed ML thread debated whether GPT-5.5’s widely reported ‘Big Model Feel’ (a phrase originating on r/LocalLLaMA that spread to r/MachineLearning and X within 48 hours) represents a genuine capability jump or a combination of improved UX and better instruction-following. Top arguments in favour of real capability: Terminal-Bench 2.0 and MRCR v2 numbers are hard to fake, and multiple independent red-teamers noted qualitatively different behaviour on multi-hop reasoning chains. Top sceptical arguments: the ‘feel’ could be driven largely by 40% token efficiency (shorter, more direct answers feel more intelligent) and the model still fails on the same classes of spatial and causal reasoning tasks as GPT-5.4. Community consensus leaned toward ‘real but narrower than the hype.’",
+        "upvotes": 1240
+      },
+      {
+        "sub": "r/LocalLLaMA",
+        "title": "Qwen3.6-27B — best coding model you can run on consumer GPU (benchmarks + real-world tests)",
+        "link": "https://news.ycombinator.com/item?id=47863217",
+        "summary": "Community members validated Qwen3.6-27B’s headline claims across a range of hardware: RTX 5090 (~80 tok/s at 218k context), RTX 4090 (~45 tok/s at 128k context), Mac M4 Max 128GB (~30 tok/s at full context). Most-upvoted comment: ‘This is what the open-source community has been waiting for — a model that fits on one GPU and genuinely competes with frontier closed models on the tasks developers actually run.’ One dissenting thread noted Qwen3.6-27B trails Claude Opus 4.7 on natural language understanding and long-document summarisation outside of code. The HN post on the same story drew 888 points and 407 comments, making it the most-engaged AI post on HN this week.",
+        "upvotes": 888
+      },
+      {
+        "sub": "r/LocalLLaMA",
+        "title": "Meta Muse Spark is closed-source — is Meta’s open-source era really over?",
+        "link": "https://www.reddit.com/r/LocalLLaMA/",
+        "summary": "Continuing discussion from last week’s Muse Spark launch. Dominant sentiment: grief and frustration, as Meta Llama weights are the foundation for most popular fine-tunes, quantised models, and community tooling. Top comments charted Meta’s trajectory from Llama 1 (open) through Llama 4 Maverick (open but late) to Muse Spark (fully closed), arguing it represents a clear directional shift. A minority argued this was always inevitable once Meta’s models became genuinely frontier-capable and competitively sensitive. The thread’s conclusion: the open-source frontier now runs through Alibaba (Qwen), Moonshot AI (Kimi), and DeepSeek, with Meta no longer the anchor.",
+        "upvotes": 2100
+      }
+    ],
+    "x": [
+      {
+        "handle": "@ylecun",
+        "link": "https://x.com/ylecun",
+        "text": "Yann LeCun posted on April 18 challenging claims by Dario Amodei, Sam Altman, Yoshua Bengio, and Geoffrey Hinton on AI’s employment effects: ‘Industry executives should defer to labor economists on AI’s employment effects. Read Philippe Aghion and Erik Brynjolfsson rather than listening to tech CEOs with financial interests in a particular narrative.’ The post drew hundreds of replies. LeCun also referenced his April 1 Brown University lecture where he restated that LLMs are ‘a dead-end for AGI’ while calling AI tools the most powerful accelerant for scientific discovery he has seen."
+      },
+      {
+        "handle": "@claudeai",
+        "link": "https://x.com/claudeai/status/2046328619249684989",
+        "text": "Anthropic’s official Claude account announced on April 20: ‘Live Artifacts are now in Cowork. Build dashboards and trackers that connect directly to your apps and files — they auto-refresh every time you open them. No more manually rebuilding reports.’ The announcement included a demo showing a project tracker auto-updating from a connected Asana workspace and a sales dashboard pulling live Salesforce data. This confirms Claude Cowork is moving from static document generation toward a persistent, always-fresh data layer for ongoing work."
+      },
+      {
+        "handle": "@OpenAIDevs",
+        "link": "https://x.com/OpenAIDevs/status/2047742566410736090",
+        "text": "OpenAI Developers announced on April 24: ‘GPT-5.5 is now available in the API. Higher intelligence, improved token efficiency, and better at multi-step agentic tasks. The model uses ~40% fewer output tokens on equivalent Codex tasks compared to GPT-5.4.’ Replies focused on the doubled pricing and whether efficiency gains compensate. The thread also discussed new WebSocket support in the Responses API (April 22) that cuts agentic workflow latency by up to 40% via persistent connections, with Codex, Vercel AI SDK, Cline, and Cursor all reporting significant speed gains."
+      },
+      {
+        "handle": "@alibaba_qwen",
+        "link": "https://x.com/alibaba_qwen/status/2046939764428009914",
+        "text": "Qwen team on April 22: ‘Qwen3.6-27B is out. A 27B dense model that outperforms our own 397B-A17B MoE across all major coding benchmarks. Apache 2.0. Weights on HuggingFace. It’s not a scaling win — it’s an efficiency win. We rebuilt the training recipe from scratch.’ Follow-up: the key architectural change is a new sparse attention kernel that scales to 262k+ context without quadratic memory cost, combined with a revised data mix tripling high-quality multi-file coding examples."
+      },
+      {
+        "handle": "@reach_vb",
+        "link": "https://x.com/reach_vb",
+        "text": "Vaibhav Srivastav (Hugging Face) on April 21 announcing ml-intern: ‘We just open-sourced an AI that does ML internship-level post-training work autonomously. It reads papers, finds datasets, writes training scripts, runs evals, and iterates. Took Qwen3-1.7B from 10% to 32% on GPQA in under 10 hours. Claude Code best: 22.99%. Ours: 32%. Open-source under Apache 2.0. This is what the Hugging Face ecosystem enables — the whole Hub as the agent’s workspace.’"
+      }
+    ]
+  },
+
+  "worthTesting": [
+    {
+      "num": 1,
+      "title": "GPT-5.5 on a complex agentic coding task",
+      "link": "https://openai.com/index/introducing-gpt-5-5/",
+      "desc": "The week’s biggest new model. Best tested on multi-step agentic tasks requiring reading multiple files, making decisions, running tests, and iterating. Terminal-Bench 2.0 score of 82.7% means it should handle complex shell scripting and DevOps workflows better than any previous public model. Available in ChatGPT (Plus and above) and via API.",
+      "prompt": "You have access to a bash terminal. Clone https://github.com/example/todo-app, identify all security vulnerabilities, write fixes for each, run the test suite to confirm nothing broke, then write a security audit report summarising what you found and fixed.",
+      "tags": ["model", "tool"]
+    },
+    {
+      "num": 2,
+      "title": "Kimi K2.6 — 300-agent swarm for a large coding project",
+      "link": "https://www.kimi.com/blog/kimi-k2-6",
+      "desc": "The leading open-weights model this week for long-horizon agentic coding. Access via kimi.com or the HuggingFace model. The 4,000-step, 300-agent capability is accessible via the API with agent orchestration enabled. Best tested with tasks requiring parallel workstreams across a large codebase.",
+      "prompt": "Build a complete REST API for a blog platform: user auth, posts, comments, tags, and search. Use separate agents for each domain. Each agent should write tests, handle errors, and document endpoints. Produce a final OpenAPI spec.",
+      "tags": ["model", "open-source"]
+    },
+    {
+      "num": 3,
+      "title": "ml-intern — automate your next fine-tuning run",
+      "link": "https://github.com/huggingface/ml-intern",
+      "desc": "If you have a small base model you’ve wanted to fine-tune but haven’t had the engineering time, ml-intern is worth a weekend trial. It handles literature search, dataset sourcing, training loop execution, and evaluation. Requires HuggingFace token with write access and cloud GPU compute.",
+      "prompt": "Fine-tune Qwen3-1.7B on medical question answering. Find the best available open dataset on HuggingFace, identify 3 relevant training techniques from recent papers, run a baseline and one improved training run, and report GPQA and MedQA scores before and after.",
+      "tags": ["tool", "research", "open-source"]
+    },
+    {
+      "num": 4,
+      "title": "Qwen3.6-27B locally via Ollama",
+      "link": "https://huggingface.co/Qwen/Qwen3.6-27B",
+      "desc": "If you have an RTX 4090 or better, this is the best local coding model available as of this week. Pull via Ollama (ollama pull qwen3.6:27b). Compare against your current local model on a real-world codebase review task.",
+      "prompt": "Review this pull request diff [paste diff here]. Identify any bugs, security issues, performance problems, or style violations. For each issue, explain why it’s a problem and propose a specific fix with code.",
+      "tags": ["model", "open-source"]
+    },
+    {
+      "num": 5,
+      "title": "Claude lifestyle connectors: chain Spotify + AllTrails + Uber",
+      "link": "https://claude.com/blog/connectors-for-everyday-life",
+      "desc": "The lifestyle connector expansion is best tested by chaining two or more services in a single request. The Spotify + AllTrails combination is the canonical demo, but Uber + Resy for a night-out planner is equally interesting. Connect apps at claude.ai → Settings → Connectors.",
+      "prompt": "I’m free this Saturday in Helsinki. Plan me an outdoor activity for the morning (check AllTrails for trails under 2 hours near Helsinki), book an Uber to the trailhead for 9am, queue a workout playlist on Spotify that lasts the duration of the hike, and find a good restaurant near the trailhead on Resy for lunch after.",
+      "tags": ["tool", "workflow"]
+    }
+  ],
+
+  "promptOfWeek": {
+    "title": "The Erdős One-Shot: apply frontier reasoning to your hardest open problem",
+    "desc": "Inspired by the amateur who solved a 60-year-old Erdős problem with a single GPT-5.4 Pro prompt, this template is designed to help you apply frontier reasoning to a problem in your domain that has resisted conventional solutions. The key insight: don’t ask for an answer — ask the model to find the structural insight or ‘key algebraic manoeuvre’ that makes the problem tractable, then verify it yourself.",
+    "prompt": "I have been stuck on the following problem for [time period]: [describe your problem precisely, including what you have already tried and why each approach failed]. I am not asking you to solve it completely. I want you to identify the single most promising structural insight, mathematical trick, or reframing that might unlock progress — the ‘key move’ that makes the problem tractable. Think step by step, consider analogies to solved problems in adjacent domains, and flag your confidence level for each suggested direction."
+  }
+}
